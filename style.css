@@ -1,0 +1,326 @@
+
+/* font-family: 'Kolker Brush', cursive;
+font-family: 'Roboto Flex', sans-serif; */
+
+
+/* NORMALIZACION */
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box; /*eSTO MANTIEN EL ANCHO Y EL ALTO A PESAR DE PADING Y BODY */
+  font-family: 'Roboto Flex', sans-serif; /* AÑADIDO */
+  list-style: none; /* QUITA LOS PUNTOS y decoración DE LAS LISTAS */
+  text-decoration: none; /* QUITA LOS SUBRAYADOS DE LOS LINKS */
+  color: white; /* COLOR DE TEXTO POR DEFECTO */
+
+}
+
+body{ 
+    background-color: black; /* COLOR DE FONDO POR DEFECTO */
+
+}
+
+header {
+    position: fixed; /* FIJA EL HEADER EN LA PARTE SUPERIOR DE LA PÁGINA */
+    top: 0; /* FIJA EL HEADER A LA PARTE SUPERIOR */ 
+    right: 0; /* FIJA EL HEADER A LA DERECHA */
+    z-index: 100; /* FIJA EL HEADER POR ENCIMA DE OTROS ELEMENTOS */
+    width: 100%; /* ANCHO DEL HEADER */
+    display: flex; /* UTILIZA FLEXBOX PARA ALINEAR LOS ELEMENTOS */
+    justify-content: space-between; /*ESPACIA LOS ELEMENTOS DEL HEADER */
+    align-items: center; /* ALINEA LOS ELEMENTOS DEL HEADER VERTICALMENTE */
+    padding: 20px 5%; /* ESPACIO INTERNO DEL HEADER */
+    background-color: rgba(0, 0, 0, 0.8); /* FONDO SEMITRANSPARENTE DEL HEADER */
+
+}
+
+.logo
+{
+  
+    font-size: 30px; /* TAMAÑO DE FUENTE DEL LOGO */
+    font-weight: 1000; /* PESO DE FUENTE DEL LOGO */
+    color: rgb(26, 184, 78); /* COLOR DEL LOGO */
+}
+
+.navlist{    display: flex; /* UTILIZA FLEXBOX PARA ALINEAR LOS ELEMENTOS */
+  
+
+}
+
+.navlist li a {
+   margin-left: 60px; /* MARGEN IZQUIERDO DE LOS LINKS */
+   font-size: 15px; /* TAMAÑO DE FUENTE DE LOS LINKS */
+   font-weight: 500; /* PESO DE FUENTE DE LOS LINKS */
+   border-bottom: transparent 2px solid; /* BORDE INFERIOR TRANSPARENTE DE LOS LINKS, se pone para luego transicionar */
+   transition: all .5s ease-in; /* TRANSICIÓN DEL BORDE esto rs para transicionar 
+   todas las caracteristicas del .navlist*/
+
+}
+
+.navlist li a:hover {
+    border-bottom: rgb(91, 194, 22) 2px solid; /* BORDE INFERIOR VERDE DE LOS LINKS AL PASAR EL MOUSE */
+   
+}
+
+#menu-icon {
+    display: none; /* OCULTA EL ICONO DEL MENÚ EN PANTALLAS GRANDES, para que solo se vea cuando la página colapse */
+}
+#menu-icon {
+    font-size: 35px;
+    z-index: 100; /* FIJA EL ICONO DEL MENÚ POR ENCIMA DE OTROS ELEMENTOS */
+    cursor: pointer; /* CAMBIA EL CURSOR A MANO AL PASAR SOBRE EL ICONO DEL MENÚ */
+}
+
+#menu-toggle {
+    display: none; /* OCULTA EL TOGGLE DEL MENÚ EN PANTALLAS GRANDES, para luego para que se colapse aparezca el menu */
+}
+.menu-icon-action {
+    display: none; /* OCULTA LA ACCIÓN DEL ICONO DEL MENÚ EN PANTALLAS GRANDES 
+    para qu eno se le pueda hacer click*/
+}
+.hero{
+    height: 100%; /* ALTURA DEL HERO */
+    width: 100%; /* ANCHO DEL HERO */
+    min-height: 100vh; /* ALTURA MÍNIMA DEL HERO */
+    background: linear-gradient(245.59deg, #31494e 0%, #385e70 25%, #131313 75%);
+    position: relative; /* POSICIONA EL HERO RELATIVAMENTE PARA QUE
+     LOS ELEMENTOS ABSOLUTOS SE POSICIONEN DENTRO DE ÉL, nos permite usar top, bottom, left, right */
+    display: grid; /* UTILIZA GRID PARA ALINEAR LOS ELEMENTOS para qu el hero se puedad dividir en dos columnas*/
+    grid-template-columns: 1fr 1fr; /* DOS COLUMNAS DE IGUAL ANCHO */
+    align-items: center; /* ALINEA LOS ELEMENTOS DEL HERO VERTICALMENTE */
+    gap: 2rem; /* ESPACIO ENTRE LOS ELEMENTOS DEL HERO */
+   
+} 
+
+.section{
+    padding: 100px 0; 
+    /* ESPACIO INTERNO DE LA SECCIÓN */
+}
+.hero-text h1 {
+        color: rgb(96, 182, 43); /* COLOR DEL TITULO */
+        font-size: 70px; /* TAMAÑO DE FUENTE DEL TITULO */
+        font-weight: 600; /* PESO DE FUENTE DEL TITULO */
+        margin-bottom: 40px; /* MARGEN INFERIOR DEL TITULO */
+        line-height: 1; /* ALTURA DE LÍNEA DEL TITULO */
+        margin: 0 0 30px; /* MARGEN DEL TITULO */
+    }
+
+.hero-text p {
+        font-size: 30px; /* TAMAÑO DE FUENTE DEL TEXTO */
+        margin-bottom: 50px; /* MARGEN INFERIOR DEL TEXTO */
+        line-height: 1.5; /* ALTURA DE LÍNEA DEL TEXTO */
+        margin: 0 0 20px; /* MARGEN DEL TEXTO */
+        font-weight: 400; /* PESO DE FUENTE DEL TEXTO */
+      
+    }
+
+
+.hero-image img {
+    width: 600px; /* ANCHO DE LA IMAGEN */
+    margin: 10px 0 0 10%; /* MARGEN DE LA IMAGEN */
+    height: auto; /* ALTURA AUTOMÁTICA DE LA IMAGEN */
+    border-radius: 50%; 
+    transition: all 5s linear; /* TRANSICIÓN DE LA IMAGEN, la transicion va a ser lineal*/
+   
+}
+
+.hero-image img:hover {
+    width: 700px; /* ANCHO DE LA IMAGEN AL PASAR EL MOUSE */
+    opacity: 0.6;
+} /* OPACIDAD DE LA IMAGEN AL PASAR EL MOUSE */
+
+.hero-text a {
+    display: inline-block; /* MUESTRA EL ENLACE COMO UN BLOQUE EN LÍNEA */
+    background-color: seagreen; /* COLOR DE FONDO DEL ENLACE */
+    border: transparent 2px solid; /* BORDE INFERIOR TRANSPARENTE DEL ENLACE */
+    border-radius: 20px; /* REDONDEA LOS BORDES DEL ENLACE */
+    color: white; /* COLOR DEL TEXTO DEL ENLACE */
+    padding: 7px 15px; /* ESPACIO INTERNO DEL ENLACE */
+    line-height: 1.4; /* ALTURA DE LÍNEA DEL ENLACE */
+    font-size: 20px; /* TAMAÑO DE FUENTE DEL ENLACE */
+    font-weight: 500; /* PESO DE FUENTE DEL ENLACE */
+    transition: all 0.3s ease-in-out; /* TRANSICIÓN DEL ENLACE */
+
+}
+.hero-text p,
+.hero-text a
+ {
+    margin-left: 120px; /* Ajusta el valor según lo que necesites */
+}
+
+.hero-text h1
+{
+    margin-left: 40px; /* Ajusta el valor según lo que necesites */
+}
+
+
+
+
+.hero-text a:hover {
+    background-color: #6d1f75; /* COLOR DE FONDO DEL ENLACE AL PASAR EL MOUSE */
+    text-underline-position: below; /* POSICIONA EL SUBRAYADO DEL TEXTO DEL ENLACE */
+    border-bottom: 2px solid #1ab84e;
+    border-color: #1ab84e; /* BORDE INFERIOR VERDE DEL ENLACE AL PASAR EL MOUSE */
+    color: white; /* COLOR DEL TEXTO DEL ENLACE AL PASAR EL MOUSE */
+    text-shadow: #31494e 0px 0px 10px; /* SOMBRA DEL TEXTO DEL ENLACE AL PASAR EL MOUSE */
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5); /* SOMBRA DEL ENLACE AL PASAR EL MOUSE */
+    transform: translateX(8px); /* MUEVE EL ENLACE AL PASAR EL MOUSE */
+}
+
+div.hero-image {
+    display: flex; /* UTILIZA FLEXBOX PARA ALINEAR LOS ELEMENTOS */
+    justify-content: center; /* CENTRA LOS ELEMENTOS HORIZONTALMENTE */
+    align-items: center; /* CENTRA LOS ELEMENTOS VERTICALMENTE */
+    margin-top: 20px; /* MARGEN SUPERIOR DEL HERO */
+    margin-left: 20px; /* MARGEN IZQUIERDO DEL HERO */
+}
+
+.icons{
+
+    position: absolute; /* POSICIONA LOS ÍCONOS ABSOLUTAMENTE */
+    top: 50vh; /* POSICIONA LOS ÍCONOS A LA MITAD DE LA ALTURA DE LA PÁGINA */
+    padding: 0 3%; /* ESPACIO INTERNO DE LOS ÍCONOS */
+    transform: translateY(-50%); /* CENTRA LOS ÍCONOS VERTICALMENTE */
+   }
+
+.icons i {
+    display: block; /* MUESTRA LOS ÍCONOS COMO BLOQUES */
+    margin: 26px 0; /* MARGEN SUPERIOR E INFERIOR DE LOS ÍCONOS */
+    font-size: 30px; /* TAMAÑO DE FUENTE DE LOS ÍCONOS */
+    color: white; /* COLOR DE LOS ÍCONOS */
+    transition: all 0.5s ease; /* TRANSICIÓN DE LOS ÍCONOS */
+
+   }
+
+.icons i:hover {
+    color: #1ab84e; /* COLOR DE LOS ÍCONOS AL PASAR EL MOUSE */
+    transform: translateX(10px); /* MUEVE LOS ÍCONOS AL PASAR EL MOUSE */ 
+    text-shadow: #31494e 0px 0px 10px; /* SOMBRA DE LOS ÍCONOS AL PASAR EL MOUSE */
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5); /* SOMBRA DE LOS ÍCONOS AL PASAR EL MOUSE */
+}  
+
+.scroll-down {
+    position: absolute; /* POSICIONA EL SCROLL ABSOLUTAMENTE */
+    bottom: 6%; /* POSICIONA EL SCROLL A 6% DESDE LA PARTE INFERIOR */
+    right: 3%; /* POSICIONA EL SCROLL A LA DERECHA */
+
+}
+
+.scroll-down i{
+    display: block; /* MUESTRA EL SCROLL COMO UN BLOQUE */
+    padding: 12px; /* ESPACIO INTERNO DEL SCROLL */
+    font-size: 25px; /* TAMAÑO DE FUENTE DEL SCROLL */
+    background-color: #062711; /* COLOR DE FONDO DEL SCROLL */
+    border-radius: 30px; /* REDONDEA LOS BORDES DEL SCROLL */
+    transition: all 0.5s ease; /* TRANSICIÓN DEL SCROLL */
+
+}
+
+.scroll-down i:hover {
+    background-color: #1ab84e; /* COLOR DE FONDO DEL SCROLL AL PASAR EL MOUSE */
+    color: white; /* COLOR DEL TEXTO DEL SCROLL AL PASAR EL MOUSE */
+    transform: translateY(-10px); /* MUEVE EL SCROLL AL PASAR EL MOUSE */
+    text-shadow: #31494e 0px 0px 10px; /* SOMBRA DEL TEXTO DEL SCROLL AL PASAR EL MOUSE */
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5); /* SOMBRA DEL SCROLL AL PASAR EL MOUSE */
+}
+
+/* MEDIA QUERIES PARA RESPONSIVE DESIGN */
+@media(max-width: 992px) 
+{
+    section{
+        padding:0 3%; /* ESPACIO INTERNO DE LA SECCIÓN */
+        transition: .2s;
+    
+    }
+
+    .icons{
+        display: none; /* OCULTA LOS ÍCONOS EN PANTALLAS PEQUEÑAS */
+    }
+
+    .hero-text{
+        padding-top: 0; /* QUITA EL ESPACIO SUPERIOR DEL TEXTO DEL HERO */
+    }
+
+    .hero-image{
+
+        text-align: center; /* CENTRA LOS ELEMENTOS DEL HERO */
+
+    }
+
+    .hero-image img{
+        width: 80%;
+        margin: 10% 0 0 10%;/* CENTRA LA IMAGEN DEL HERO */
+    }
+    .hero-text h1 {
+        font-size: 50px; /* REDUCE EL TAMAÑO DE FUENTE DEL TITULO EN PANTALLAS PEQUEÑAS */
+        margin-left: 0; /* QUITA EL MARGEN IZQUIERDO DEL TITULO */
+    }
+
+    .scroll-down {
+        display: none; /* OCULTA EL SCROLL EN PANTALLAS PEQUEÑAS */
+    }
+
+}
+
+/* Aca vamos a hacer mediaqueries para pantallas de celular */
+@media (max-width: 768px)   {
+    .menu-icon-action {
+        display: block; /* MUESTRA LA ACCIÓN DEL ICONO DEL MENÚ EN PANTALLAS PEQUEÑAS */
+    }
+
+    #menu-icon {
+        display: block; /* MUESTRA EL ICONO DEL MENÚ EN PANTALLAS PEQUEÑAS */
+    }
+
+    .hero-text {
+        text-align: center; /* CENTRA EL TEXTO DEL HERO EN PANTALLAS PEQUEÑAS */
+        margin-top: 200px; /* MARGEN SUPERIOR AUTOMÁTICO DEL TEXTO DEL HERO */
+    }
+
+    .hero-image img{
+        margin: 0; /* QUITA EL MARGEN DE LA IMAGEN DEL HERO EN PANTALLAS PEQUEÑAS */
+
+    }
+    .hero-image img:hover{
+        transform: none;
+    }
+
+    .hero{
+        height: 100%; /* ALTURA DEL HERO EN PANTALLAS PEQUEÑAS */
+        gap: 1rem; /* ESPACIO ENTRE LOS ELEMENTOS DEL HERO EN PANTALLAS PEQUEÑAS */
+        grid-template-columns: 1fr; /* UNA SOLA COLUMNA EN EL HERO EN PANTALLAS PEQUEÑAS */
+    }
+
+    .navlist {
+        position: absolute; /* POSICIONA LA LISTA DE NAVEGACIÓN ABSOLUTAMENTE */
+        top: 100%; /* POSICIONA LA LISTA DE NAVEGACIÓN JUSTO DEBAJO DEL HEADER */
+        right: -100%; /* POSICIONA LA LISTA DE NAVEGACIÓN A LA DERECHA */
+        width: 160px; /* ANCHO DE LA LISTA DE NAVEGACIÓN */
+        height: 250px; /* ALTURA DE LA LISTA DE NAVEGACIÓN */
+        background-color: rgba(27, 11, 107, 0.8); /* FONDO SEMITRANSPARENTE DE LA LISTA DE NAVEGACIÓN */
+        display: flex; /* UTILIZA FLEXBOX PARA ALINEAR LOS ELEMENTOS */
+        flex-direction: column; /* ALINEA LOS ELEMENTOS DE LA LISTA DE NAVEGACIÓN EN COLUMNA */
+        align-items: center; /* ALINEA LOS ELEMENTOS DE LA LISTA DE NAVEGACIÓN VERTICALMENTE */
+        padding: 30px 20px; /* ESPACIO INTERNO DE LA LISTA DE NAVEGACIÓN */
+        transition: all 0.5s ease; /* TRANSICIÓN DE LA LISTA DE NAVEGACIÓN */
+    }   
+
+    .navlist a {
+        display: block; /* MUESTRA LOS LINKS COMO BLOQUES */
+        margin: 7px 0; /* MARGEN SUPERIOR E INFERIOR*/
+    }
+
+    #menu-toggle:checked + label.menu-icon-action + ul
+    {
+        right: 0; /* MUESTRA LA LISTA DE NAVEGACIÓN AL HACER CLICK EN EL ICONO DEL MENÚ */
+    }
+
+
+
+
+
+
+
+}        
+
+    
